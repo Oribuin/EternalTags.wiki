@@ -6,6 +6,11 @@
   * [How do I use this?](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#how-do-i-use-this)
   * [Commands](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#commands--permissions)
   * [Placeholders](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#placeholderapi-placeholders)
+
+## Plugin Configuration
+* **[tags.yml](https://github.com/Oribuin/EternalTags/wiki/tags.yml)**
+
+
 ## API Usage
 * **[Getting Started](github.com/Oribuin/EternalTags/wiki/API-Introduction)**
 
