@@ -28,6 +28,6 @@ tags:
 
 ***
 
-## Create Command
+### Create Command
 To create a tag in-game, You can use the command `/tags create <id> <tag>`, This tag will be assigned all the default values for a tag, This tag can be further modified using the `/tags edit <tag> <option> <value>
 
