@@ -1,4 +1,4 @@
-## How to create a tag
+## Creating Tags
 
 You have two different options to use when creating a tag, the first and most common option is through the tags.yml, this is the most efficient way to create many tags at once.
 
