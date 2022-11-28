@@ -2,7 +2,7 @@ The tags.yml is used to configure all the tags within the plugin, this is where 
 
 (Note: `This file will not work if you are using mysql to save tag data`)
 
-
+### Config Options
 | Option        | Description | Example | Optional |
 | -             | -           | -       | -        |
 | `name`        | This is the display name for the tag | `name: Example` | Yes |
