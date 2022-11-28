@@ -1,8 +1,8 @@
-## Creating Tags
+The tags.yml is used to configure all the tags within the plugin, this is where all the options are defined for each tag. 
 
-You have two different options to use when creating a tag, the first and most common option is through the tags.yml, this is the most efficient way to create many tags at once.
+(Note: `This file will not work if you are using mysql to save tag data`)
 
-### tags.yml 
+
 | Option        | Description | Example | Optional |
 | -             | -           | -       | -        |
 | `name`        | This is the display name for the tag | `name: Example` | Yes |
@@ -12,7 +12,7 @@ You have two different options to use when creating a tag, the first and most co
 | `icon` | This is the display material for this item in particular | `icon: OAK_SIGN` | Yes |
 | `order` | This is the custom order for the icon in the gui, Requires `CUSTOM` sort-type, configured in the GUIs. Custom tags are ordered lowest to highest | `icon: 1` | Yes |
 
-Here is an example of how this is written in the config.
+### Working Example
 ```yml
 tags:
   example-tag: # The technical id, this is how we differentitate each tag..
@@ -25,9 +25,3 @@ tags:
     icon: 'OAK_SIGN'
     order: 1
 ```
-
-***
-
-### Create Command
-To create a tag in-game, You can use the command `/tags create <id> <tag>`, This tag will be assigned all the default values for a tag, This tag can be further modified using the `/tags edit <tag> <option> <value>
-
