@@ -6,7 +6,7 @@
   * [How do I use this?](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#how-do-i-use-this)
   * [Commands](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#commands--permissions)
   * [Placeholders](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#placeholderapi-placeholders)
-* **[Introduction](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support)**
+* **[Chat Plugin Support](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support)**
   * [RoseChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#rosechat)
   * [DeluxeChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#deluxechat)
   * [ChatChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#chatchat)
