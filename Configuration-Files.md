@@ -1,8 +1,22 @@
+## Introduction
+Here is information regarding all the important configuration files for EternalTags
+
+## config.yml
+| Option        | Description | Default |
+| -             | -           | -       |
+| default-tag   | This is the tag that will show when a player doesn't have an active tag, Can be set to `random` to change per user. | `none` |
+| formatted-placeholder | This is the text that will show in the `formatted` placeholders when empty. | `None` |
+| tag-unlocked-format | The text to show for the `has-unlocked` placeholder when unlocked. | `&a&lUnlocked` |
+| tag-locked-format | The text to show for the `has-unlocked` placeholder when locked. | `&c&lLocked` |
+| remove-inaccessible-tags | Should any tag the player doesn't have permission for be automatically removed. | `false` |
+| tag-prefix | The text that will be shown before the tag when using the `tag` placeholder. | `''` |
+| tag-suffix | The text that will be shown after the tag when using the `tag` placeholder. | `''` |
+| save-tagdata-mysql | Should all tags be saved into MySQL? (Replaces tags.yml, Useful for bungee servers) | false |
+| mysql-settings | Configuration for saving into MySQL instead of SQLite. | - |
+## tags.yml
 The tags.yml is used to configure all the tags within the plugin, this is where all the options are defined for each tag. 
 
 (Note: `This file will not work if you are using mysql to save tag data`)
-
-### Config Options
 | Option        | Description | Example | Optional |
 | -             | -           | -       | -        |
 | `name`        | This is the display name for the tag | `name: Example` | Yes |
