@@ -7,11 +7,18 @@
   * [Commands](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#commands--permissions)
   * [Placeholders](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#placeholderapi-placeholders)
 
-## Plugin Configuration
+### Chat Plugin Support
+* **[Introduction](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support)**
+  * [RoseChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#rosechat)
+  * [DeluxeChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#deluxechat)
+  * [ChatChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#chatchat)
+  * [EssentialsXChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#essentialsxchat)
+  * [VentureChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#venturechat)
+### Configuration Files
 * **[tags.yml](https://github.com/Oribuin/EternalTags/wiki/tags.yml)**
 
 
-## API Usage
+### API Usage
 * **[Getting Started](github.com/Oribuin/EternalTags/wiki/API-Introduction)**
 
 ## Support
