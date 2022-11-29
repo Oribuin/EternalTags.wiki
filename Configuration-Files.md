@@ -4,6 +4,7 @@ Here is information regarding all the important configuration files for EternalT
 ## config.yml
 | Option        | Description | Default |
 | -             | -           | -       |
+| locale        | Changes the plugin languages to a langugage in the `/locale/` folder. | `en_US` |
 | default-tag   | This is the tag that will show when a player doesn't have an active tag, Can be set to `random` to change per user. | `none` |
 | formatted-placeholder | This is the text that will show in the `formatted` placeholders when empty. | `None` |
 | tag-unlocked-format | The text to show for the `has-unlocked` placeholder when unlocked. | `&a&lUnlocked` |
