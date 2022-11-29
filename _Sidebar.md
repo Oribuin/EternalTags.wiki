@@ -2,21 +2,27 @@
 * **[Home](https://github.com/Oribuin/EternalTags/wiki)**
 * **[Installation](https://github.com/Oribuin/EternalTags/wiki#download--installation)**
   * [Dependencies](https://github.com/Oribuin/EternalTags/wiki#dependencies)
-* **[Commands, Permissions & Placeholders](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions)**
+* **[Commands, Permissions](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions)**
   * [How do I use this?](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#how-do-i-use-this)
   * [Commands](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#commands--permissions)
-  * [Placeholders](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#placeholderapi-placeholders)
+* **[Placeholders](https://github.com/Oribuin/EternalTags/wiki/Commands-&-Permissions#placeholderapi-placeholders)**
+
+## Configuration
+* **[Configuration Files](https://github.com/Oribuin/EternalTags/wiki/Configuration-Files)**
+  * [config.yml](https://github.com/Oribuin/EternalTags/wiki/Configuration-Files#configyml)
+  * [tags.yml](https://github.com/Oribuin/EternalTags/wiki/Configuration-Files#tagsyml)
+
+## Plugin Support
 * **[Chat Plugin Support](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support)**
   * [RoseChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#rosechat)
   * [DeluxeChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#deluxechat)
   * [ChatChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#chatchat)
   * [EssentialsXChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#essentialsxchat)
   * [VentureChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#venturechat)
-* **[Configuration Files](https://github.com/Oribuin/EternalTags/wiki/Configuration-Files)**
-  * [config.yml](https://github.com/Oribuin/EternalTags/wiki/Configuration-Files#configyml)
-  * [tags.yml](https://github.com/Oribuin/EternalTags/wiki/Configuration-Files#tagsyml)
-* **[API Usage](github.com/Oribuin/EternalTags/wiki/API-Introduction)**
+
+## API Usage
+* **[Introduction](github.com/Oribuin/EternalTags/wiki/API-Introduction)**
   * [Setup](https://github.com/Oribuin/EternalTags/wiki/API-Introduction#setup)
 
-### Support
+## Support
 * **[Join the Discord Server](https://discord.gg/B9uCCVF)**
