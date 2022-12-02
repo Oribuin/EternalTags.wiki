@@ -5,11 +5,9 @@
 ### What is EternalTags?
 EternalTags is a spigot plugin aimed to provide direct RGB Hex Support and MySQL/SQLite saving.
 
-&nbsp;
 ## Plugin Support
 If you need help with our plugins, have questions or have any bugs to report, [Join My Server](https://discord.gg/B9uCCVF), We provide support to for any my plugins.
 
-&nbsp;
 ## Download & Installation
 ### How to install
 To install the plugin, You can visit our [Spigot Page](https://www.spigotmc.org/resources/eternaltags.91842/) or our [Releases Page](https://github.com/Oribuin/EternalTags/releases) to start downloading the jar file. Upload the jar file into your `/plugins/` folder and **restart** the server, Once the server has started and the required dependency is running, You should be able to find all the plugin files in `/plugins/EternalTags/` folder.
