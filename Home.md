@@ -2,6 +2,9 @@
 
 &nbsp;
 
+> ![Build](https://img.shields.io/github/actions/workflow/status/Oribuin/EternalTags/gradle.yml?color=%2300B4DB&style=for-the-badge) ![BStats Server Count](https://img.shields.io/bstats/servers/11508?color=%2300B4DB&style=for-the-badge) ![BStats Player Count](https://img.shields.io/bstats/players/11508?color=%2300B4DB&style=for-the-badge) ![Downloads](https://img.shields.io/spiget/downloads/91842?color=00B4DB&style=for-the-badge)
+
+
 ### What is EternalTags?
 EternalTags is a spigot plugin aimed to provide direct RGB Hex Support and MySQL/SQLite saving.
 
