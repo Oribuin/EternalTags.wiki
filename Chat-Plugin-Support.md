@@ -2,9 +2,9 @@
 The most common use for EternalTags is a cosmetic item displayed in the chat, Here are several chat plugins that we know are supported using EternalTags.
 
 ### RoseChat
-This is the personal recommendation above all other chat plugins due to the simplicity and the flexibility. [Here](https://github.com/Rosewood-Development/RoseChat/) is the link to the resource
-
 https://github.com/Rosewood-Development/RoseChat/wiki/
+
+This is the personal recommendation above all other chat plugins due to the simplicity and the flexibility. [Here](https://github.com/Rosewood-Development/RoseChat/) is the link to the resource
 
 **Add this into your custom-placeholders.yml**
 ```yml
@@ -29,9 +29,9 @@ global:
 ```
 
 ### DeluxeChat
-Note: This project is abandoned and may not support the RGB Tags well, We recommend using ChatChat over this project.
-
 https://wiki.helpch.at/clips-plugins/deluxechat
+
+Note: This project is abandoned and may not support the RGB Text well, We recommend [RoseChat](https://github.com/Rosewood-Development/RoseChat) above all. If you would like to stick to the same developers, you can use [ChatChat](https://github.com/HelpChat/ChatChat)
 
 ```yml
 formats:
@@ -46,10 +46,11 @@ formats:
 ```
 
 ## ChatChat
-**This is the __free__ deluxe chat replacement, This plugin uses MiniMessage to format all messages so there may be compatibility issues, Tags may have to be formatted in MiniMessage, If you are a DeluxeChat user, this plugin will be the most familiar to you**
-
 https://wiki.helpch.at/helpchat-plugins/chatchat/
 
+**This is the __free__ deluxe chat replacement, This plugin uses MiniMessage to format all messages so there may be compatibility issues, Tags may have to be formatted in MiniMessage, If you were previously a DeluxeChat user, this plugin will be the most familiar to you**
+
+If you would like information regarding MiniMessage Formatting, you can look [here](https://docs.adventure.kyori.net/minimessage/format.html), although EternalTags is not completely compatible with minimessage.
 ```yaml
 default-format: 'default'
 formats:
@@ -65,12 +66,13 @@ formats:
 ```
 
 ### EssentialsXChat
+https://essentialsx.net/
 
 Essentials does **not** support PlaceholderAPI within the plugin itself, to use PAPI Placeholders inside Essentials, You will need to download [ChatInjector](https://www.spigotmc.org/resources/chatinjector-1-13.81201/), Make sure you download the version that supports 1.16+ or you will come across problems.
 
 All Placeholders in EssentialsXChat will use `{`placeholder`}` instead of the typical `%`placeholder`%`.
 ```yaml
-format: '{eternaltags_tag} {DISPLAYNAME} : {MESSAGE}'
+format: '{eternaltags_tag} {DISPLAYNAME} &7» {MESSAGE}'
 ```
 
 ### VentureChat
@@ -79,4 +81,12 @@ https://www.spigotmc.org/wiki/venturechat-wiki/
 Channels:
   Global:
     format: "%eternaltags_tag% &b{player_displayname} &7» &f"
+```
+
+### LPC
+https://www.spigotmc.org/resources/lpc-chat-formatter-1-7-10-1-19.68965/
+
+There have been reports of the plugin displaying empty space when a tag isnt equipped, this can be resolved with the setting `tag-suffix: ' '` in the EternalTags config.yml.
+```yaml
+chat-format: "%eternaltags_tag%{prefix}{name}&r &7»: &f{message}"
 ```
