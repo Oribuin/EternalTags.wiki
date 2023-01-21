@@ -19,6 +19,8 @@
   * [ChatChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#chatchat)
   * [EssentialsXChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#essentialsxchat)
   * [VentureChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#venturechat)
+  * [LPC](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#lpc)
+
 
 ## API Usage
 * **[Introduction](github.com/Oribuin/EternalTags/wiki/API-Introduction)**
