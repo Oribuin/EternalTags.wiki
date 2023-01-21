@@ -31,7 +31,7 @@ global:
 ### DeluxeChat
 https://wiki.helpch.at/clips-plugins/deluxechat
 
-Note: This project is abandoned and may not support the RGB Text well, We recommend [RoseChat](https://github.com/Rosewood-Development/RoseChat) above all. If you would like to stick to the same developers, you can use [ChatChat](https://github.com/HelpChat/ChatChat)
+Note: This project is abandoned and may not support the RGB Text well. We recommend [RoseChat](https://github.com/Rosewood-Development/RoseChat) above all, If you would like to stick to the same developers, you can use [ChatChat](https://github.com/HelpChat/ChatChat)
 
 ```yml
 formats:
