@@ -10,7 +10,9 @@ This is the personal recommendation above all other chat plugins due to the simp
 ```yml
 tag-prefix:
   text:
-    default: '%eternaltags_tag_stripped%' #RoseChat formats tags using the exact same methods
+    condition: '%eternaltags_active%' # Check if the player has an active tag
+    default: '' # Empty Text Bar
+    true: '%eternaltags_tag_stripped% ' # RoseChat uses the same hex tools as EternalTags
   hover:
     default:
       - ' &f| &7Click to change your'
