@@ -27,7 +27,7 @@ tag-prefix:
 global:
   default: true
   visible-anywhere: true
-  format: '{tag-prefix} {player}{separator}{message}'
+  format: '{tag-prefix}{player}{separator}{message}'
 ```
 
 ### DeluxeChat
