@@ -14,18 +14,26 @@ Aliases for EternalTags commands include `/eternaltags`, All commands and aliase
 | /tags   | Opens the main tags gui. This command permission is required for all other sub commands. | eternaltags.use |
 | /tags help | Displays a list of plugin commands | - |
 | /tags reload | Reloads the plugin's files and applies any changes | eternaltags.reload |
+| /tags categories | Opens the categories GUI | eternaltags.categories |
 | /tags clear | Clears your current active tag. | eternaltags.clear |
 | /tags clear [player] [silent] | Clear's another player's current | eternaltags.clear.other |
-| /tags convert <plugin> | Converts tags from other tag plugins to EternalTags | eternaltags.convert |
-| /tags create <name> <tag> | Creates a new tag | eternaltags.create |
-| /tags delete <tag> | Deletes a tag and removes the active users | eternaltags.delete |
-| /tags edit <tag> <option> <value> | Can modify a tag with new values | eternaltags.edit |
+| /tags convert \<plugin> | Converts tags from other tag plugins to EternalTags | eternaltags.convert |
+| /tags create \<name> \<tag> | Creates a new tag | eternaltags.create |
+| /tags delete \<tag> | Deletes a tag and removes the active users | eternaltags.delete |
+| /tags edit | Base command for all tag editing. | eternaltags.edit |
+| /tags edit category \<tag> \<newCategory> | Changes a tag's category | |
+| /tags edit description \<tag> \<order> \<line> | Changes a tag's description, setting line to "remove" will remove line. | |
+| /tags edit icon \<tag> [remove] | Changes tag icon to the item in the player's hand. | |
+| /tags edit name \<tag> \<name> | Changes a tag's name. | |
+| /tags edit order \<tag> \<order> | Changes a tag's order | |
+| /tags edit permission \<tag> \<permission> | Changes a tag's permission | |
+| /tags edit tag \<tag> \<new-display-tag> | Changes a tag's display text. | | 
 | /tags favorite [tag] | Can be used to option the Favorites GUI or add/remove a tag as a favorite | eternaltags.favorite |
 | /tags random | Will equip the player with a random tag they own | eternaltags.random |
-| /tags search <keyword> | Will search for a tag in the gui | eternaltags.search |
-| /tags set <tag> | Changes your current active tag | eternaltags.set |
-| /tags set <tag> [player] [silent] | CHanges another player's current active tag | eternaltags.set.other |
-| /tags setall <tag> [silent] | Changes all online player's active tag | eternaltags.setall |
+| /tags search \<keyword> | Will search for a tag in the gui | eternaltags.search |
+| /tags set \<tag> | Changes your current active tag | eternaltags.set |
+| /tags set \<tag> [player] [silent] | CHanges another player's current active tag | eternaltags.set.other |
+| /tags setall \<tag> [silent] | Changes all online player's active tag | eternaltags.setall |
 
 ## PlaceholderAPI Placeholders
 All PlaceholderAPI placeholders will begin with `eternaltags_` and require `%`percentage symbols`%` to work. A working example is `%eternaltags_tag%`
@@ -41,11 +49,13 @@ All PlaceholderAPI placeholders will begin with `eternaltags_` and require `%`pe
 | tag_permission | The active tag permission |
 | tag_description | The active tag description |
 | tag_order | The active tag order | 
-| tag_icon | The active tag icon material name |
-| tag_active | If the player has a tag active (Returns `true`/`false`) | 
+| active | If the player has a tag active (Returns `true`/`false`) | 
 | total | Total tags available number |
-| joined | Total tags player unlocked number |
+| joined | All player's tags joined in a string |
+| unlocked | Total tags unlocked |
 | favourites | Total tags favourited number |
-| joined | All player's tags joined together as a single string |
-| get_<tag> | Shows the display tag for the tag with the given id | 
-| get-formatted | Shows the display tag for the given id, Shows default value when empty | 
+| get_\<tag> | Shows the display tag for the tag with the given id | 
+| get-formatted_\<tag> | Shows the display tag for the given id, Shows default value when empty | 
+| has_\<tag> | Displays true/false on whether a user has the given tag |
+| has-unlocked_\<tag> | Displays a formatted result on whether a user has the given tag |
+| active_\<tag> | true/false on whether the given tag is active for the user | 
