@@ -74,7 +74,7 @@ Essentials does **not** support PlaceholderAPI within the plugin itself, to use 
 
 All Placeholders in EssentialsXChat will use `{`placeholder`}` instead of the typical `%`placeholder`%`.
 ```yaml
-format: '{eternaltags_tag} {DISPLAYNAME} &7» {MESSAGE}'
+format: '{eternaltags_tag}&r{DISPLAYNAME} &7» {MESSAGE}'
 ```
 
 ### VentureChat
