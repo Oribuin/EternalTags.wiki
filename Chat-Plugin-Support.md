@@ -4,7 +4,7 @@ The most common use for EternalTags is a cosmetic item displayed in the chat, He
 ### RoseChat
 https://github.com/Rosewood-Development/RoseChat/wiki/
 
-This is the personal recommendation above all other chat plugins due to the simplicity and the flexibility. [Here](https://github.com/Rosewood-Development/RoseChat/) is the link to the resource
+This is the **personal recommendation** above all other chat plugins due to the simplicity and the flexibility it can provide. Currently, **this plugin is in beta** in the [Rosewood Development](https://discord.com/invite/MgUsTBK) Discord Server, You can find the most recent jar files [here](https://discord.com/channels/518259896400085012/1022179258476544010)
 
 **Add this into your custom-placeholders.yml**
 ```yml
