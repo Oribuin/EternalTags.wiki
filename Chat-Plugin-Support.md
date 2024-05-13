@@ -30,23 +30,6 @@ global:
   format: '{tag-prefix}{player}{separator}{message}'
 ```
 
-### DeluxeChat
-https://wiki.helpch.at/clips-plugins/deluxechat
-
-Note: This project is abandoned and may not support the RGB Text well. We recommend [RoseChat](https://github.com/Rosewood-Development/RoseChat) above all, If you would like to stick to the same developers, you can use [ChatChat](https://github.com/HelpChat/ChatChat)
-
-```yml
-formats:
-  default:
-    priority: 2147483647
-    channel: ''
-    prefix: '%eternaltags_tag% '
-    name_color: '&b'
-    name: '%player_name%'
-    suffix: '&7»'
-    chat_color: '&f'
-```
-
 ## ChatChat
 https://wiki.helpch.at/helpchat-plugins/chatchat/
 
@@ -91,4 +74,21 @@ https://www.spigotmc.org/resources/lpc-chat-formatter-1-7-10-1-19.68965/
 There have been reports of the plugin displaying empty space when a tag isnt equipped, this can be resolved with the setting `tag-suffix: ' '` in the EternalTags config.yml.
 ```yaml
 chat-format: "%eternaltags_tag%{prefix}{name}&r &7»: &f{message}"
+```
+
+### DeluxeChat
+https://wiki.helpch.at/clips-plugins/deluxechat
+
+Note: This project is abandoned and may not support the RGB Text well. We recommend [RoseChat](https://github.com/Rosewood-Development/RoseChat) above all, If you would like to stick to the same developers, you can use [ChatChat](https://github.com/HelpChat/ChatChat)
+
+```yml
+formats:
+  default:
+    priority: 2147483647
+    channel: ''
+    prefix: '%eternaltags_tag% '
+    name_color: '&b'
+    name: '%player_name%'
+    suffix: '&7»'
+    chat_color: '&f'
 ```
