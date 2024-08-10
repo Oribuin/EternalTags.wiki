@@ -24,7 +24,6 @@
 # Vouchers
 * **[Voucher Support](https://github.com/Oribuin/EternalTags/wiki/Voucher-Support)**
   * [Ori Vouchers](https://github.com/Oribuin/EternalTags/wiki/Voucher-Support#vouchers-oribuin)
-  * [RoseLoot](https://github.com/Oribuin/EternalTags/wiki/Voucher-Support#roseloot)
 
 
 ## API Usage
