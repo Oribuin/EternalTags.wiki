@@ -30,15 +30,3 @@ eternaltags-smiley:
     - '[console] lp user %player_name% permission set eternaltags.tags.smiley_face true'
     - '[console] tags set %player_name% smiley_face'
 ```
-
-### RoseLoot
-https://www.spigotmc.org/resources/roseloot.101979/
-
-This is a premium plugin which is incredibly useful at creating vouchers while also providing a plethora of functionality outside of vouchers (Adding custom drops to any loot table in minecraft), With these additional features you can create a much more advanced system within redeemable vouchers. Add weather, world or biome conditions for everything.
-
-The cost for this is the premium price and a higher level of complexity with configuration, luckily, the support team for the plugin are very good at handling whatever issues you have.
-```yml
-todo :3333
-```
-
-
