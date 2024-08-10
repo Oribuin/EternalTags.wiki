@@ -21,6 +21,11 @@
   * [VentureChat](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#venturechat)
   * [LPC](https://github.com/Oribuin/EternalTags/wiki/Chat-Plugin-Support#lpc)
 
+# Vouchers
+* **[Voucher Support](https://github.com/Oribuin/EteranlTags/wiki/Voucher-Support)**
+  * [Ori Vouchers](https://github.com/Oribuin/EternalTags/wiki/Voucher-Support#vouchers-oribuin)
+  * [RoseLoot](https://github.com/Oribuin/EternalTags/wiki/Voucher-Support#roseloot)
+
 
 ## API Usage
 * **[Introduction](github.com/Oribuin/EternalTags/wiki/API-Introduction)**
