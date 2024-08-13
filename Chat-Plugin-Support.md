@@ -53,7 +53,9 @@ formats:
 ### EssentialsXChat
 https://essentialsx.net/
 
-Essentials does **not** support PlaceholderAPI within the plugin itself, to use PAPI Placeholders inside Essentials, You will need to download [ChatInjector](https://www.spigotmc.org/resources/chatinjector-1-13.81201/), Make sure you download the version that supports 1.16+ or you will come across problems.
+Essentials does **not** support PlaceholderAPI within the plugin itself, to use PAPI Placeholders inside Essentials, You will need to enable the `chat-placeholders` option in the config.yml and adjust your chat plugin accordingly. It is **ONLY** recommended you change this option if your chat plugin **doesn't** support PlaceholderAPI natively. This does not modify your chat format only allows placeholders to be added
+
+This option is only available on 1.3.2+
 
 All Placeholders in EssentialsXChat will use `{`placeholder`}` instead of the typical `%`placeholder`%`.
 ```yaml
